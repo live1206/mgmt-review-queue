@@ -1,6 +1,6 @@
 ## Management AutoPR review queues
 
-Checked: 2026-12-06T07:15:14+00:00 · Azure/azure-sdk-for-net
+Checked: 2026-12-07T07:49:43+00:00 · Azure/azure-sdk-for-net
 
 Groups are exclusive; each qualifying PR appears in exactly one section.
 
@@ -9,6 +9,7 @@ Groups are exclusive; each qualifying PR appears in exactly one section.
 | PR | Package | Review threads |
 | --- | --- | --- |
 | https://github.com/Azure/azure-sdk-for-net/pull/62960 | Azure.ResourceManager.FrontDoor | 0 resolved, 2 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/63071 | Azure.ResourceManager.PureStorageBlock | 43 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63545 | Azure.ResourceManager.AppService | 1 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63581 | Azure.ResourceManager.IotOperations | 0 resolved, 2 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63698 | Azure.ResourceManager.EventGrid | 0 resolved, 5 unresolved |
@@ -19,29 +20,27 @@ Groups are exclusive; each qualifying PR appears in exactly one section.
 | https://github.com/Azure/azure-sdk-for-net/pull/64442 | Azure.ResourceManager.DesktopVirtualization | 0 resolved, 2 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65028 | Azure.ResourceManager.NetworkSecurity | 14 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65075 | Azure.ResourceManager.Confluent | 0 resolved, 4 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/65094 | Azure.ResourceManager.Compute.BulkActions | 0 resolved, 1 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/65107 | Azure.ResourceManager.Enclave | 8 resolved, 3 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/65094 | Azure.ResourceManager.Compute.BulkActions | 0 resolved, 3 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65175 | Azure.ResourceManager.Marketplace.Saas | 18 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65176 | Azure.ResourceManager.Marketplace.ProfessionalService | 16 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65334 | Azure.ResourceManager.Windows365.ServiceConnector | 1 resolved, 10 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65341 | Azure.ResourceManager.Compute.WorkloadManager | 0 resolved, 2 unresolved |
 
-### 2. net - pullrequest passed + no unresolved review threads (5)
+### 2. net - pullrequest passed + no unresolved review threads (3)
 
 | PR | Package | Review threads |
 | --- | --- | --- |
 | https://github.com/Azure/azure-sdk-for-net/pull/62296 | Azure.ResourceManager.Quota | 11 resolved, 0 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/63071 | Azure.ResourceManager.PureStorageBlock | 43 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63702 | Azure.ResourceManager.NetworkCloud | 5 resolved, 0 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/64589 | Azure.ResourceManager.PostgreSql | 10 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65370 | Azure.ResourceManager.Sql | No threads |
 
-### 3. Ready to merge: approved + no unresolved review threads (2)
+### 3. Ready to merge: approved + no unresolved review threads (3)
 
 | PR | Package | Review threads |
 | --- | --- | --- |
 | https://github.com/Azure/azure-sdk-for-net/pull/62376 | Azure.ResourceManager.Playwright | 1 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63809 | Azure.ResourceManager.FileShares | 10 resolved, 0 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/65107 | Azure.ResourceManager.Enclave | 11 resolved, 0 unresolved |
 
 All groups: open, non-draft management AutoPR; the current head's exact `net - pullrequest` check must complete successfully.
 
