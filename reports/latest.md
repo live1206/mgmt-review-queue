@@ -1,37 +1,38 @@
 ## Management AutoPR review queues
 
-Checked: 2026-12-07T07:49:43+00:00 · Azure/azure-sdk-for-net
+Checked: 2026-12-08T10:47:56+00:00 · Azure/azure-sdk-for-net
 
 Groups are exclusive; each qualifying PR appears in exactly one section.
 
-### 1. net - pullrequest passed + unresolved review threads (17)
+### 1. net - pullrequest passed + unresolved review threads (13)
 
 | PR | Package | Review threads |
 | --- | --- | --- |
 | https://github.com/Azure/azure-sdk-for-net/pull/62960 | Azure.ResourceManager.FrontDoor | 0 resolved, 2 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/63071 | Azure.ResourceManager.PureStorageBlock | 43 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63545 | Azure.ResourceManager.AppService | 1 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63581 | Azure.ResourceManager.IotOperations | 0 resolved, 2 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/63667 | Azure.ResourceManager.ApplicationInsights | 0 resolved, 2 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63698 | Azure.ResourceManager.EventGrid | 0 resolved, 5 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63705 | Azure.ResourceManager.MachineLearning | 0 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63843 | Azure.ResourceManager.CarbonOptimization | 0 resolved, 10 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63886 | Azure.ResourceManager.Hci.Vm | 0 resolved, 15 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/64274 | Azure.ResourceManager.ResourceHealth | 1 resolved, 2 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/64442 | Azure.ResourceManager.DesktopVirtualization | 0 resolved, 2 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/65028 | Azure.ResourceManager.NetworkSecurity | 14 resolved, 1 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/65075 | Azure.ResourceManager.Confluent | 0 resolved, 4 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/65094 | Azure.ResourceManager.Compute.BulkActions | 0 resolved, 3 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/64274 | Azure.ResourceManager.ResourceHealth | 3 resolved, 1 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/65028 | Azure.ResourceManager.NetworkSecurity | 15 resolved, 2 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65175 | Azure.ResourceManager.Marketplace.Saas | 18 resolved, 1 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/65176 | Azure.ResourceManager.Marketplace.ProfessionalService | 16 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65334 | Azure.ResourceManager.Windows365.ServiceConnector | 1 resolved, 10 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/65341 | Azure.ResourceManager.Compute.WorkloadManager | 0 resolved, 2 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/65433 | Azure.ResourceManager.AppNetwork | 0 resolved, 1 unresolved |
 
-### 2. net - pullrequest passed + no unresolved review threads (3)
+### 2. net - pullrequest passed + no unresolved review threads (8)
 
 | PR | Package | Review threads |
 | --- | --- | --- |
 | https://github.com/Azure/azure-sdk-for-net/pull/62296 | Azure.ResourceManager.Quota | 11 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63702 | Azure.ResourceManager.NetworkCloud | 5 resolved, 0 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/64500 | Azure.ResourceManager.DataProtectionBackup | 2 resolved, 0 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/64707 | Azure.ResourceManager.ContainerRegistry | 7 resolved, 0 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/65075 | Azure.ResourceManager.Confluent | 7 resolved, 0 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/65176 | Azure.ResourceManager.Marketplace.ProfessionalService | 17 resolved, 0 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/65341 | Azure.ResourceManager.Compute.WorkloadManager | 2 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65370 | Azure.ResourceManager.Sql | No threads |
 
 ### 3. Ready to merge: approved + no unresolved review threads (3)
