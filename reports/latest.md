@@ -1,6 +1,6 @@
 ## Management AutoPR review queues
 
-Checked: 2026-12-12T14:40:06+00:00 · Azure/azure-sdk-for-net
+Checked: 2026-12-13T13:11:00+00:00 · Azure/azure-sdk-for-net
 
 Groups are exclusive; each qualifying PR appears in exactly one section.
 
@@ -8,12 +8,12 @@ Groups are exclusive; each qualifying PR appears in exactly one section.
 
 | PR | Package | Review threads |
 | --- | --- | --- |
-| https://github.com/Azure/azure-sdk-for-net/pull/62453 | Azure.ResourceManager.Migrate | 43 resolved, 1 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/62453 | Azure.ResourceManager.Migrate | 43 resolved, 5 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/62882 | Azure.ResourceManager.DeviceRegistry | 16 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/62960 | Azure.ResourceManager.FrontDoor | 5 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63014 | Azure.ResourceManager.AppService.SreAgent | 8 resolved, 3 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63239 | Azure.ResourceManager.DeviceRegistry.SoftwareUpdate | 13 resolved, 2 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/63545 | Azure.ResourceManager.AppService | 11 resolved, 2 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/63545 | Azure.ResourceManager.AppService | 12 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63698 | Azure.ResourceManager.EventGrid | 7 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63703 | Azure.ResourceManager.AIGateway | 13 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63750 | Azure.ResourceManager.Advisor | 11 resolved, 1 unresolved |
