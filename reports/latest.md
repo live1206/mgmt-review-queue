@@ -1,6 +1,6 @@
 ## Management AutoPR review queues
 
-Checked: 2026-12-26T05:39:16+00:00 · Azure/azure-sdk-for-net
+Checked: 2026-12-27T05:29:20+00:00 · Azure/azure-sdk-for-net
 
 Groups are exclusive; each qualifying PR appears in exactly one section.
 
@@ -31,7 +31,7 @@ Groups are exclusive; each qualifying PR appears in exactly one section.
 | https://github.com/Azure/azure-sdk-for-net/pull/65343 | Azure.ResourceManager.Sql | 15 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65845 | Azure.ResourceManager.Network | 5 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65879 | Azure.ResourceManager.Quota | 13 resolved, 0 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/65881 | Azure.ResourceManager.Playwright | 5 resolved, 0 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/65881 | Azure.ResourceManager.Playwright | 11 resolved, 0 unresolved |
 
 ### 3. Ready to merge: approved + no unresolved review threads (4)
 
