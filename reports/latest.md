@@ -1,44 +1,40 @@
 ## Management AutoPR review queues
 
-Checked: 2026-12-28T05:59:25+00:00 · Azure/azure-sdk-for-net
+Checked: 2026-12-29T06:55:49+00:00 · Azure/azure-sdk-for-net
 
 Groups are exclusive; each qualifying PR appears in exactly one section.
 
-### 1. net - pullrequest passed + unresolved review threads (11)
+### 1. net - pullrequest passed + unresolved review threads (10)
 
 | PR | Package | Review threads |
 | --- | --- | --- |
 | https://github.com/Azure/azure-sdk-for-net/pull/62882 | Azure.ResourceManager.DeviceRegistry | 16 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/63239 | Azure.ResourceManager.DeviceRegistry.SoftwareUpdate | 14 resolved, 2 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/64094 | Azure.ResourceManager.ProviderHub | 11 resolved, 2 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/64647 | Azure.ResourceManager.DataTransfer | 38 resolved, 3 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/64745 | Azure.ResourceManager.PureStorageBlock | 14 resolved, 1 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/64647 | Azure.ResourceManager.DataTransfer | 38 resolved, 4 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65175 | Azure.ResourceManager.Marketplace.Saas | 18 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65701 | Azure.ResourceManager.CognitiveServices | 0 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65759 | Azure.ResourceManager.Compute.Recommender | 2 resolved, 1 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/65886 | Azure.ResourceManager.ContainerService | 0 resolved, 15 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/65886 | Azure.ResourceManager.ContainerService | 2 resolved, 15 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65888 | Azure.ResourceManager.ResilienceManagement | 25 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65889 | Azure.ResourceManager.FoundryLocal | 10 resolved, 2 unresolved |
 
-### 2. net - pullrequest passed + no unresolved review threads (8)
+### 2. net - pullrequest passed + no unresolved review threads (6)
 
 | PR | Package | Review threads |
 | --- | --- | --- |
 | https://github.com/Azure/azure-sdk-for-net/pull/63545 | Azure.ResourceManager.AppService | 30 resolved, 0 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/63843 | Azure.ResourceManager.CarbonOptimization | 18 resolved, 0 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/64745 | Azure.ResourceManager.PureStorageBlock | 16 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65176 | Azure.ResourceManager.Marketplace.ProfessionalService | 17 resolved, 0 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/65239 | Azure.ResourceManager.GuestConfiguration.Inventory | 19 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65343 | Azure.ResourceManager.Sql | 15 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65845 | Azure.ResourceManager.Network | 5 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65879 | Azure.ResourceManager.Quota | 13 resolved, 0 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/65881 | Azure.ResourceManager.Playwright | 11 resolved, 0 unresolved |
 
-### 3. Ready to merge: approved + no unresolved review threads (4)
+### 3. Ready to merge: approved + no unresolved review threads (3)
 
 | PR | Package | Review threads |
 | --- | --- | --- |
 | https://github.com/Azure/azure-sdk-for-net/pull/63809 | Azure.ResourceManager.FileShares | 10 resolved, 0 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/64491 | Azure.ResourceManager.PaloAltoNetworks.Ngfw | 23 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65042 | Azure.ResourceManager.SecurityCenter | 19 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65107 | Azure.ResourceManager.Enclave | 11 resolved, 0 unresolved |
 
