@@ -1,6 +1,6 @@
 ## Management AutoPR review queues
 
-Checked: 2026-12-29T06:55:49+00:00 · Azure/azure-sdk-for-net
+Checked: 2026-12-30T05:59:28+00:00 · Azure/azure-sdk-for-net
 
 Groups are exclusive; each qualifying PR appears in exactly one section.
 
@@ -15,19 +15,18 @@ Groups are exclusive; each qualifying PR appears in exactly one section.
 | https://github.com/Azure/azure-sdk-for-net/pull/65175 | Azure.ResourceManager.Marketplace.Saas | 18 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65701 | Azure.ResourceManager.CognitiveServices | 0 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65759 | Azure.ResourceManager.Compute.Recommender | 2 resolved, 1 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/65886 | Azure.ResourceManager.ContainerService | 2 resolved, 15 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/65886 | Azure.ResourceManager.ContainerService | 16 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65888 | Azure.ResourceManager.ResilienceManagement | 25 resolved, 1 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65889 | Azure.ResourceManager.FoundryLocal | 10 resolved, 2 unresolved |
 
-### 2. net - pullrequest passed + no unresolved review threads (6)
+### 2. net - pullrequest passed + no unresolved review threads (5)
 
 | PR | Package | Review threads |
 | --- | --- | --- |
 | https://github.com/Azure/azure-sdk-for-net/pull/63545 | Azure.ResourceManager.AppService | 30 resolved, 0 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/64745 | Azure.ResourceManager.PureStorageBlock | 16 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65176 | Azure.ResourceManager.Marketplace.ProfessionalService | 17 resolved, 0 unresolved |
+| https://github.com/Azure/azure-sdk-for-net/pull/65239 | Azure.ResourceManager.GuestConfiguration.Inventory | 19 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65343 | Azure.ResourceManager.Sql | 15 resolved, 0 unresolved |
-| https://github.com/Azure/azure-sdk-for-net/pull/65845 | Azure.ResourceManager.Network | 5 resolved, 0 unresolved |
 | https://github.com/Azure/azure-sdk-for-net/pull/65879 | Azure.ResourceManager.Quota | 13 resolved, 0 unresolved |
 
 ### 3. Ready to merge: approved + no unresolved review threads (3)
