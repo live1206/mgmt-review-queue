@@ -1,6 +1,6 @@
 ## Management AutoPR review queues
 
-Checked: 2027-01-01T06:33:55+00:00 · Azure/azure-sdk-for-net
+Checked: 2027-01-02T05:52:26+00:00 · Azure/azure-sdk-for-net
 
 Groups are exclusive; each qualifying PR appears in exactly one section.
 
